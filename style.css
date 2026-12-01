@@ -1,0 +1,64 @@
+:root{--ink:#10222b;--teal:#0e6b5c;--teal-d:#0a4f44;--gold:#e0a526;--mist:#eaf1ee;--line:#cfdcd7;--muted:#4d6670;--bad:#b3261e}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Instrument Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque';font-weight:800;font-size:1.4rem;text-decoration:none;color:var(--teal)}
+.logo img{height:52px;width:auto;max-width:220px;object-fit:contain;display:block}.logo{gap:0;line-height:0}
+nav a{margin-left:22px;text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--teal)}
+.hero{background:var(--teal-d);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800}
+.hero p{margin-top:16px;max-width:46ch;color:#cfe5df}
+.btn{display:inline-block;margin-top:20px;background:var(--gold);color:var(--ink);padding:12px 22px;border:0;border-radius:6px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.btn:hover{background:#f0b838}
+.btn.ghost{background:#fff;border:1.5px solid var(--line)}
+.calc{background:#fff;color:var(--ink);border-radius:10px;padding:24px;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.calc h2{font-size:1.4rem;margin-bottom:14px}
+.tabs{display:flex;gap:6px;margin-bottom:14px}
+.tabs button{flex:1;padding:9px;border:1.5px solid var(--line);background:#fff;border-radius:6px;font:inherit;font-weight:600;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+label{display:block;font-size:.88rem;font-weight:600;margin:10px 0 4px}
+input,select,textarea{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:6px;font:inherit;background:#fff}
+textarea{min-height:100px}
+.result{margin-top:16px;padding:14px;background:var(--mist);border-radius:6px}
+.result strong{font-family:'Bricolage Grotesque';font-size:1.8rem;display:block}
+.result small,.note{color:var(--muted)}
+section{padding:64px 0}
+section h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:28px;max-width:60ch}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+table{width:100%;border-collapse:collapse;min-width:480px}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--mist);font-size:.9rem}
+tr:last-child td{border-bottom:0}
+td.num{font-variant-numeric:tabular-nums;font-weight:600}
+.note{font-size:.85rem;margin-top:10px}
+.alt{background:var(--mist)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.grid h3{font-size:1.2rem;margin-bottom:6px;color:var(--teal-d)}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;list-style:none;padding:0}
+.steps li{counter-increment:s;padding-top:14px;border-top:4px solid var(--gold)}
+.steps li::before{content:"Step " counter(s);display:block;font-weight:600;color:var(--teal);margin-bottom:4px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact p{margin-bottom:10px}
+footer{background:var(--ink);color:#b8cbd1;padding:32px 0;font-size:.85rem}
+footer p+p{margin-top:8px}
+/* admin */
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:24px;margin:24px 0}
+.card h2{font-size:1.4rem;margin-bottom:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}
+.rt input{min-width:80px}
+.ok{color:var(--teal-d);font-weight:600;margin:12px 0}
+.err{color:var(--bad);font-weight:600;margin:12px 0}
+.hidden{display:none}
+@media(max-width:600px){.logo img{height:44px;max-width:170px}}\n@media(max-width:780px){.hero .wrap,.contact,.two{grid-template-columns:1fr}nav a{margin-left:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.adm-title{margin-top:32px}
+.adm-foot{margin:12px 0 40px}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Niraforex – Currency Exchange & Travel Money</title>
+<meta name="description" content="Niraforex: fair rates on foreign currency, travel cards and money transfer abroad.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="NiraForex home"><img class="brand-lockup" src="niraforex-brand.webp" alt="NiraForex — Forex Solutions. Closer to You."></a>
+  <nav aria-label="Main"><a href="#rates">Rates</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1 id="tagline">Fair rates on foreign currency.</h1>
+    <p>Buy or sell major currencies, load a travel card, or send money abroad. See our rate before you visit, with no hidden charges at the counter.</p>
+    <a class="btn" href="#contact">Book your exchange</a>
+  </div>
+  <div class="calc">
+    <h2>Quick calculator</h2>
+    <div class="tabs" role="group" aria-label="Direction">
+      <button id="tabBuy" aria-pressed="true">I want to buy</button>
+      <button id="tabSell" aria-pressed="false">I want to sell</button>
+    </div>
+    <label for="cur">Currency</label><select id="cur"></select>
+    <label for="amt">Amount in foreign currency</label>
+    <input id="amt" type="number" min="0" step="any" value="1000" inputmode="decimal">
+    <div class="result" aria-live="polite"><small id="resLabel">You pay</small><strong id="resVal">–</strong><small id="resRate"></small></div>
+  </div>
+</div></div>
+
+<section id="rates"><div class="wrap">
+  <h2>Today's rates</h2>
+  <p class="sub">Indian rupees (INR) per 1 unit of foreign currency. Updated <span id="updated"></span>.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Currency</th><th>We sell at</th><th>We buy at</th></tr></thead>
+    <tbody id="rateRows"></tbody>
+  </table></div>
+  <p class="note">Rates are indicative and change with the market. Contact us to confirm the final rate before you transact.</p>
+</div></section>
+
+<section id="services" class="alt"><div class="wrap">
+  <h2>What we do</h2><p class="sub">Simple services for travellers, students and families.</p>
+  <div class="grid">
+    <div><h3>Currency exchange</h3><p>Buy or sell major currencies in cash at a transparent, posted rate.</p></div>
+    <div><h3>Forex travel card</h3><p>Load several currencies onto one prepaid card for your trip.</p></div>
+    <div><h3>Money transfer abroad</h3><p>Send tuition, family support or travel expenses overseas with clear paperwork.</p></div>
+    <div><h3>Bulk and corporate</h3><p>Special rates for large amounts and regular business needs.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <h2>How it works</h2><p class="sub">Four steps from enquiry to cash in hand.</p>
+  <ol class="steps">
+    <li><strong>Check the rate</strong><br>Use the calculator or message us.</li>
+    <li><strong>Share your details</strong><br>Tell us currency, amount and purpose of travel.</li>
+    <li><strong>Bring your documents</strong><br>Passport, visa or ticket, and ID proof as required by law.</li>
+    <li><strong>Collect your money</strong><br>Pick up at our counter or arrange delivery.</li>
+  </ol>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap contact">
+  <div>
+    <h2>Talk to us</h2><p class="sub">Send a message and we will reply with a confirmed rate.</p>
+    <p><strong>Phone:</strong> <span id="cPhone"></span></p>
+    <p><strong>Email:</strong> <span id="cEmail"></span></p>
+    <p><strong>Address:</strong> <span id="cAddr"></span></p>
+    <p><strong>Hours:</strong> <span id="cHours"></span></p>
+  </div>
+  <div>
+    <label for="name">Your name</label><input id="name" autocomplete="name" maxlength="60">
+    <label for="msg">What do you need? (currency and amount)</label>
+    <textarea id="msg" maxlength="300" placeholder="Example: 500 USD for travel next week"></textarea>
+    <button class="btn" id="wa" type="button">Send on WhatsApp</button>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p>© <span id="yr"></span> <span id="fBrand">Niraforex</span>. All rights reserved.</p>
+  <p id="licence"></p>
+</div></footer>
+<script src="app.js"></script>
+</body>
+</html>
